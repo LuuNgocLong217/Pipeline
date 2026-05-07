@@ -9,3 +9,5 @@ public class App {
         return a + b;
     }
 }
+//first:24s
+//test maven cache
